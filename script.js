@@ -58,14 +58,5 @@ if (pdfViewer) {
         .addEventListener("click", function() {
             window.location.href = "index.html";
         });
-
-    document.getElementById("printButton")
-    .addEventListener("click", function() {
-
-        if (pdfViewer.src) {
-            pdfViewer.contentWindow.focus();
-            pdfViewer.contentWindow.print();
-        }
-
-    });
+    
 }
