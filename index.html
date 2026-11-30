@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Results Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <img src="assets/university-logo.png" alt="University Logo">
+        <h1>University Results Portal</h1>
+        <p>II YEAR I SEMESTER UG DEGREE REVALUATION RESULTS DEC-2025</p>
+        <small>Released: 27 November 2026</small>
+    </header>
+
+    <main class="search-container">
+        <h2>Check Your Results</h2>
+        <p>Enter your Hall Ticket Number below.</p>
+
+        <form id="searchForm">
+            <input
+                type="text"
+                id="hallTicket"
+                placeholder="Enter Hall Ticket Number"
+                required
+            >
+
+            <button type="submit">View Results</button>
+        </form>
+
+        <p id="errorMessage"></p>
+    </main>
+
+    <footer>
+        University Results Portal
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
