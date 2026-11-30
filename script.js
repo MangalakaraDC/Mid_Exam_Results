@@ -60,9 +60,12 @@ if (pdfViewer) {
         });
 
     document.getElementById("printButton")
-        .addEventListener("click", function() {
-            if (pdfViewer.src) {
-                window.open(pdfViewer.src, "_blank");
-            }
-        });
+    .addEventListener("click", function() {
+
+        if (pdfViewer.src) {
+            pdfViewer.contentWindow.focus();
+            pdfViewer.contentWindow.print();
+        }
+
+    });
 }
